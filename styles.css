@@ -67,6 +67,13 @@ a:focus-visible { outline: 3px solid #64748b; outline-offset: 5px; border-radius
 @media (max-width: 720px) { .svg-scroll .figure-svg { min-width: 680px; } }
 #earlier { border-top: 1px solid var(--border); margin-top: 40px; }
 .project-authors { margin: 18px auto 0; color: var(--muted); font-size: 15px; line-height: 1.6; }
+.project-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 24px; }
+.project-link { display: inline-flex; align-items: center; gap: 7px; padding: 8px 16px; border-radius: 999px; background: var(--heading); color: #fff; font-size: 14px; font-weight: 500; line-height: 1.4; text-decoration: none; }
+.project-link:hover { background: #22415c; }
+.project-link:focus-visible { outline: 2px solid var(--muted); outline-offset: 3px; }
+.project-link.is-soon { background: var(--slot); color: var(--muted); cursor: default; }
+.project-link em { font-style: normal; font-size: 12px; opacity: .85; }
+.project-link em::before { content: "·"; margin-right: 6px; }
 .section-intro { max-width: 860px; }
 .eyebrow { margin: 0 0 18px; color: var(--text); font-size: 13px; font-weight: 600; line-height: 1.5; letter-spacing: 0.02em; }
 .section-intro h2 { margin: 0; color: var(--heading); font-size: clamp(30px, 3.5vw, 44px); font-weight: 650; line-height: 1.16; letter-spacing: -0.035em; }
